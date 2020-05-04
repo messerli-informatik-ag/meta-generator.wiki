@@ -1,1 +1,5 @@
-Welcome to the meta-generator wiki!
+Meta-Generator
+
+# Use the generator
+
+# Write Plugins yourself
